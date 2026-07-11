@@ -714,6 +714,10 @@ impl<T> Stealer<T> {
     /// How many tasks exactly will be stolen is not specified. That said, this method will try to
     /// steal around half of the tasks in the queue, but also not more than the given limit.
     ///
+    /// # Panics
+    ///
+    /// Panics if `limit` is zero.
+    ///
     /// # Examples
     ///
     /// ```
@@ -955,6 +959,10 @@ impl<T> Stealer<T> {
     ///
     /// How many tasks exactly will be stolen is not specified. That said, this method will try to
     /// steal around half of the tasks in the queue, but also not more than the given limit.
+    ///
+    /// # Panics
+    ///
+    /// Panics if `limit` is zero.
     ///
     /// # Examples
     ///
@@ -1568,7 +1576,11 @@ impl<T> Injector<T> {
     /// Steals no more than `limit` of tasks and pushes them into a worker.
     ///
     /// How many tasks exactly will be stolen is not specified. That said, this method will try to
-    /// steal around half of the tasks in the queue, but also not more than some constant limit.
+    /// steal around half of the tasks in the queue, but also not more than the given limit.
+    ///
+    /// # Panics
+    ///
+    /// Panics if `limit` is zero.
     ///
     /// # Examples
     ///
@@ -1773,6 +1785,10 @@ impl<T> Injector<T> {
     ///
     /// How many tasks exactly will be stolen is not specified. That said, this method will try to
     /// steal around half of the tasks in the queue, but also not more than the given limit.
+    ///
+    /// # Panics
+    ///
+    /// Panics if `limit` is zero.
     ///
     /// # Examples
     ///
